@@ -1,9 +1,11 @@
-import java.util.Scanner;
-public class Reverse {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        String str = sc.nextLine();
-        String yuva = new StringBuilder(str).reverse().toString();
-        System.out.println("Reversed string: " + yuva);
+import java.util.*;
+public class Reverse{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("ENTER THE NUMBER : ");
+        int n=sc.nextInt();
+        for(int i=n;i>=1;i--){
+            System.out.print(i+",");
+        }
     }
 }
